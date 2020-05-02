@@ -16,6 +16,14 @@ Its main purpose is to be used for buffing multi-logged characters quickly.
 
 3. Run the .AHK script to generate your first ini configuration file with stock defaults. 
 
+3. Configure your character names in the given "Buffing Characters" boxes (THIS IS CASE SENSITIVE) and press "_SUBMIT CHARACTER NAMES_". 
+
+4. Configure your hotbar row speeds in the given boxes (time accept in the form of milliseconds) and press "_SUBMIT SPEEDS_". 
+
+5. Ensure all of your desired characters are logged on, making sure all of them do not have their chat windows focused, and most importantly that all of then are NOT targeting themselves (you can target another player, target a button, or don't have anything targeted at all - but make SURE you do NOT have them targeting themselves).
+
+5. You're ready to press "_START_" (or HOME key shortcut). You can stop the sequence at any time by pressing "_STOP_" in the Layers' GUI (or the END key shortcut). 
+
 
 ## FEATURES
 
