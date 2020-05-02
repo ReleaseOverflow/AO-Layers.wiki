@@ -12,13 +12,7 @@
 
 [RAID LEADER](#raid-leader)
 
-[AOID LIST CONTROLS](#aoid-list-controls)
-
-[REPORT A BUG](#report-a-bug)
-
-[QUICK LAUNCH CONTROLS](#quick-launch-controls)
-
-[LOOPER_CORE.INI FILE (INI-BASED OPTIONS)](#looper_coreini-ini-based-options)
+[BUFF_CORE.INI FILE (INI-BASED OPTIONS)](#buff_coreini-ini-based-options)
 
 [SOUND](#sound)
 
