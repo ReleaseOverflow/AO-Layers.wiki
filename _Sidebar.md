@@ -10,8 +10,6 @@
 
 [LOOP CONTROLS](#loop-controls)
 
-[RAID LEADER](#raid-leader)
-
 [BUFF_CORE.INI FILE (INI-BASED OPTIONS)](#buff_coreini-ini-based-options)
 
 [SOUND](#sound)
