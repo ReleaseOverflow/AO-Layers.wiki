@@ -1,1 +1,85 @@
-Welcome to the AO-Layers wiki!
+# Welcome to the AO Layers wiki!
+
+This application base serves as a means to send multiple buff commands to up to 6 different Anarchy Online instances at once; even while these windows are minimized.
+
+Its main purpose is to be used for buffing multi-logged characters quickly.
+
+
+
+
+
+## Installation / Setup
+
+1. Download the latest release from the Git Repo's Release section, [here](https://github.com/ReleaseOverflow/AO-Layers/releases).
+
+2. Create a folder to house your script, and move the .ahk file into there.
+
+3. Run the .AHK script to generate your first ini configuration file with stock defaults. 
+
+
+## FEATURES
+
+All features of the Engine are comprised of one of two categories; GUI-based options, and options configurable inside of the looper_core.ini file (automatically generated inside the Engine's application folder any time this file does not exist).
+
+
+## LOOP CONTROL PANEL (GUI-BASED OPTIONS)
+
+This is where you can select which character windows will recieve the buffs, and the speed the hotbar rows will execute at. 
+
+### KEYS / KEY SPEED OPTIONS
+------
+
+* HOTBAR ROW SPEEDS - These boxes accept time in the format of milliseconds (e.g. 6000ms = 6sec). Each hotbar row has its own separate time value. Enter the desired values here for each hotbar row and then submit the changes with the submit button.
+
+### LOOP CONTROLS
+------
+
+* The "_START_" button is what you use to start the looping sequence - to start sending all targeted AO character windows the appropriate hotbar commands, in sync.
+
+* The "_STOP_" button is what you use to stop the looping sequence.
+
+* The "_SUBMIT SPEEDS_" button allows you to automatically save all of the current speeds in each hotbar row speed box for the loop.
+
+* The CURRENT STATE Text indicates whether or not the looping sequence of the Engine is currently active (ACTIVE) or inactive (HIBERNATING...).
+
+
+## LOOPER_CORE.INI (INI-BASED OPTIONS)
+
+All options inside of the buff_core.ini file will come with pre-written descriptions of what each command will do.  Each command is BOOLEAN: 1 to enable, 0 to disable.
+
+Options of interest, I will list below:
+
+### SOUND
+------
+
+* LoopStart = 1
+
+Set this to 0 to disable playing a sound on the start of the Engine's loop sequence (the "_ON_" button / HOME key)
+
+
+* LoopEnd = 1
+
+Set this to 0 to disable playing a sound on the end of the Engine's loop sequence (the "_OFF_" button / END key)
+
+
+
+## HOTKEYS
+
+| HOTKEY        | DESCRIPTION   |
+| ------------- |:-------------:|
+| HOME          | Start Key Loop |
+| END           | End Key Loop      |
+
+## TROUBLESHOOTING
+
+#### Scenario B: 
+**Possible Solution:** 
+
+------
+
+## CONTACT
+
+For Inquiries, suggestions, or general questions...
+
+You can contact me in-game on one of my main characters:  
+##### Trackjock  (RK5 - Not new server)
