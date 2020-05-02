@@ -25,6 +25,7 @@ Its main purpose is to be used for buffing multi-logged characters quickly.
 5. You're ready to press "_START_" (or HOME key shortcut). You can stop the sequence at any time by pressing "_STOP_" in the Layers' GUI (or the END key shortcut). 
 
 
+
 ## FEATURES
 
 All features of the Engine are comprised of one of two categories; GUI-based options, and options configurable inside of the looper_core.ini file (automatically generated inside the Engine's application folder any time this file does not exist).
@@ -50,7 +51,7 @@ This is where you can select which character windows will recieve the buffs, and
 
 * The CURRENT ROW Text indicates which hotbar row is currently being executed.
 
-* The CURRENT STATE Text indicates whether or not the looping sequence of the Engine is currently active (ACTIVE) or inactive (HIBERNATING...).
+* The CURRENT STATE Text indicates whether or not the looping sequence of the Engine is currently active (ACTIVE) or inactive (HIBERNATING...). When the buffing loop sequence completes, this will reflect complete (COMPLETE).
 
 
 ## BUFF_CORE.INI (INI-BASED OPTIONS)
