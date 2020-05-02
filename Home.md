@@ -40,6 +40,8 @@ This is where you can select which character windows will recieve the buffs, and
 
 * The "_SUBMIT SPEEDS_" button allows you to automatically save all of the current speeds in each hotbar row speed box for the loop.
 
+* The CURRENT ROW Text indicates which hotbar row is currently being executed.
+
 * The CURRENT STATE Text indicates whether or not the looping sequence of the Engine is currently active (ACTIVE) or inactive (HIBERNATING...).
 
 
