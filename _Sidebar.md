@@ -12,7 +12,7 @@
 
 [BUFF_CORE.INI FILE (INI-BASED OPTIONS)](#buff_coreini-ini-based-options)
 
-[SOUND](#sound)
+[PERFORMANCE](#performance)
 
 [HOTKEYS](#hotkeys)
 
