@@ -43,7 +43,7 @@ This is where you can select which character windows will recieve the buffs, and
 * The CURRENT STATE Text indicates whether or not the looping sequence of the Engine is currently active (ACTIVE) or inactive (HIBERNATING...).
 
 
-## LOOPER_CORE.INI (INI-BASED OPTIONS)
+## BUFF_CORE.INI (INI-BASED OPTIONS)
 
 All options inside of the buff_core.ini file will come with pre-written descriptions of what each command will do.  Each command is BOOLEAN: 1 to enable, 0 to disable.
 
