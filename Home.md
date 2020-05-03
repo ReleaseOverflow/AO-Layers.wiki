@@ -60,17 +60,15 @@ All options inside of the buff_core.ini file will come with pre-written descript
 
 Options of interest, I will list below:
 
-### SOUND
+### PERFORMANCE / DEBUG
 ------
 
-* LoopStart = 1
+* Performance_Mode = 1
 
-Set this to 0 to disable playing a sound on the start of the Engine's loop sequence (the "_ON_" button / HOME key)
+Set this to 0 to enable automatic window minimize after shift hotbar rows.
 
 
-* LoopEnd = 1
 
-Set this to 0 to disable playing a sound on the end of the Engine's loop sequence (the "_OFF_" button / END key)
 
 
 
