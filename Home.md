@@ -22,7 +22,7 @@ Its main purpose is to be used for buffing multi-logged characters quickly.
 
 5. Ensure all of your desired characters are logged on, making sure all of them do not have their chat windows focused, and most importantly that all of them are NOT targeting themselves (you can target another player (even one of your alts), target a button, a door; not have anything targeted at all, just make sure you do _not_ have any of them targeting themselves _before_ you press "_START_" or use the HOME key shortcut to start the loop).
 
-5. You're ready to press "_START_" (or HOME key shortcut). You can stop the sequence at any time by pressing "_STOP_" in the Layers' GUI (or the END key shortcut). 
+5. You're ready to press "_START_" (or HOME key shortcut). You can stop the sequence at any time by pressing "_STOP_" in the Layers GUI (or the END key shortcut). 
 
 
 
