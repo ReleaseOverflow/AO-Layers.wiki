@@ -18,7 +18,7 @@ Its main purpose is to be used for buffing multi-logged characters quickly.
 
 3. Configure your character names in the given "Buffing Characters" boxes (THIS IS CASE SENSITIVE) and press "_SUBMIT CHARACTER NAMES_". 
 
-4. Configure your hotbar row speeds in the given boxes (time is accepted in the form of milliseconds - E.g. 6000ms = 6sec) and press "_SUBMIT SPEEDS_". (Or leave this at the default 8 seconds if no buffs on your bars will exceed 8 seconds of cast time)
+4. Configure your hotbar row speeds in the given boxes (time is accepted in the form of milliseconds - E.g. 6000ms = 6sec) and press "_SUBMIT SPEEDS_". (Or leave this at the default 8 seconds if no buffs on your bars will exceed 8 seconds of cast time).
 
 5. Ensure all of your desired characters are logged on, making sure all of them do not have their chat windows focused, and most importantly that all of them are NOT targeting themselves (you can target another player (even one of your alts), target a button, a door; not have anything targeted at all, just make sure you do _not_ have any of them targeting themselves _before_ you press "_START_" or use the HOME key shortcut to start the loop).
 
