@@ -90,7 +90,7 @@ Set this to whatever row number you want the script engine to execute as the _Th
 
 EXAMPLE: Set "_ThirdHotbarRow = 3_" to 7, and when the script engine executes _Hotbar Row Module 3_, "SHIFT+7" key combination would be issued to all active, submitted characters to shift all of their Hotbar rows to row 7.
 
-
+------
 
 
 ## HOTKEYS
