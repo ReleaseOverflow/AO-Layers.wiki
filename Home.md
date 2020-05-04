@@ -67,7 +67,7 @@ Options of interest, I will list below:
 
 Set this to 1 to enable automatic window minimize after shift + hotbar row number (This saves CPU cycles, as AO does not handle resources very well, doing this cuts almost 18% CPU usage off of each instance of the game, while in minimized state).
 
-#### Hotbar Row Numbers
+#### HOTBAR ROW NUMBERS
 ------
 
 * FirstHotbarRow = 1
