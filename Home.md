@@ -76,8 +76,6 @@ Set this to whatever row number you want the script engine to execute as the _Fi
 
 EXAMPLE: Set "_FirstHotbarRow = 1_" to 5, and when the script engine executes _Hotbar Row Module 1_, SHIFT+5 would be issued to all active, submitted characters to shift all of their Hotbar rows to row 5.
 
-EXAMPLE: Set "_FirstHotbarRow = 1_" to 5, and when the script engine executes _Hotbar Row Module 1_, "SHIFT+5" key combination would be issued to all active, submitted characters to shift all of their Hotbar rows to row 5.
-
 * SecondHotbarRow = 2
 
 Set this to whatever row number you want the script engine to execute as the _Second_ Hotbar row to execute.  
