@@ -60,7 +60,7 @@ All options inside of the buff_core.ini file will come with pre-written descript
 
 Options of interest, I will list below:
 
-### PERFORMANCE / DEBUG
+## PERFORMANCE / DEBUG
 ------
 
 * Performance_Mode = 1
