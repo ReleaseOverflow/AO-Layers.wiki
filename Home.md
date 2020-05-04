@@ -67,7 +67,28 @@ Options of interest, I will list below:
 
 Set this to 1 to enable automatic window minimize after shift + hotbar row number (This saves CPU cycles, as AO does not handle resources very well, doing this cuts almost 18% CPU usage off of each instance of the game, while in minimized state).
 
+#### Hotbar Row Numbers
+------
 
+* FirstHotbarRow = 1
+
+Set this to whatever row number you want the script engine to execute as the _First_ Hotbar row to execute.  
+
+EXAMPLE: Set "_FirstHotbarRow = 1_" to 5, and when the script engine executes _Hotbar Row Module 1_, SHIFT+5 would be issued to all active, submitted characters to shift all of their Hotbar rows to row 5.
+
+EXAMPLE: Set "_FirstHotbarRow = 1_" to 5, and when the script engine executes _Hotbar Row Module 1_, "SHIFT+5" key combination would be issued to all active, submitted characters to shift all of their Hotbar rows to row 5.
+
+* SecondHotbarRow = 2
+
+Set this to whatever row number you want the script engine to execute as the _Second_ Hotbar row to execute.  
+
+EXAMPLE: Set "_SecondHotbarRow = 2_" to 6, and when the script engine executes _Hotbar Row Module 2_, "SHIFT+6" key combination would be issued to all active, submitted characters to shift all of their Hotbar rows to row 6.
+
+* ThirdHotbarRow = 3
+
+Set this to whatever row number you want the script engine to execute as the _Third_ Hotbar row to execute.  
+
+EXAMPLE: Set "_ThirdHotbarRow = 3_" to 7, and when the script engine executes _Hotbar Row Module 3_, "SHIFT+7" key combination would be issued to all active, submitted characters to shift all of their Hotbar rows to row 7.
 
 
 
