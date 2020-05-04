@@ -14,6 +14,8 @@
 
 [PERFORMANCE](#performance--debug)
 
+[HOTBAR ROW NUMBERS](#hotbar-row-numbers)
+
 [HOTKEYS](#hotkeys)
 
 [TROUBLESHOOTING](#troubleshooting)
